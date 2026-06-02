@@ -23,6 +23,7 @@ class Agent(Protocol):
 
 
 class EchoAgent:
+    # Placeholder agent used until the production harness is wired in.
     async def run(self, data: AgentInput) -> AgentOutput:
         text = data.text.strip()
         if not text:
